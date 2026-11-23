@@ -44,9 +44,9 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="font-semibold text-lg">Get In Touch</h3>
             <div className="space-y-2 text-muted-foreground">
-              <p>📧 ndayiringiyedavid394@gmail.com</p>
-              <p>📱 +250 791 613 1891</p>
-              <p>📍 Kigali, Rwanda</p>
+              <p>ndayiringiyedavid394@gmail.com</p>
+              <p>+250 791 613 1891</p>
+              <p> Kigali, Rwanda</p>
             </div>
           </div>
         </div>

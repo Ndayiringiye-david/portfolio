@@ -15,14 +15,11 @@ const Hero = () => {
     document.body.appendChild(link)
     link.click()
     document.body.removeChild(link)
-    
     setIsLoading(true)
     setTimeout(() => {
       setIsLoading(false)
     }, 2000)
   }
-
-  
   const handleViewProjects = () => {
     const projectsSection = document.getElementById('projects')
     if (projectsSection) {
