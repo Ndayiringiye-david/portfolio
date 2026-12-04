@@ -1,4 +1,4 @@
-const config = {
+﻿const config = {
   darkMode: ["class"],
   content: [
     "./pages/**/*.{js,jsx}",
@@ -131,7 +131,7 @@ const config = {
   		},
   		fontFamily: {
   			sans: [
-  				'Inter',
+  				'Poppins',
   				'system-ui',
   				'sans-serif'
   			],

@@ -13,7 +13,6 @@ const customIcon = new L.Icon({
   shadowUrl: null,
   shadowSize: null,
 });
-
 const LocationMap = () => {
   const position = [-1.9441, 30.0619];
   return (
@@ -35,5 +34,4 @@ const LocationMap = () => {
     </div>
   );
 };
-
 export default LocationMap;

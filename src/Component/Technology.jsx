@@ -170,7 +170,7 @@ const Skills = () => {
 
   return (
     <section id="skills" className="py-20 bg-background min-h-screen">
-      <div className="w-11/12 mx-auto px-4">
+      <div className="w-full px-6 sm:px-10 lg:px-12">
         <motion.div
           ref={headerRef}
           initial={{ opacity: 0, y: 50 }}
