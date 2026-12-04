@@ -15,11 +15,11 @@ const navItems = [
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
-  const [theme, setTheme] = useState("light")
+  const [theme, setTheme] = useState("dark")
   const [activeName, setActiveName] = useState("Home")
 
   useEffect(() => {
-    const savedTheme = localStorage.getItem("theme") || "light"
+    const savedTheme = localStorage.getItem("theme") || "dark"
     setTheme(savedTheme)
     applyTheme(savedTheme)
   }, [])
