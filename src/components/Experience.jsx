@@ -10,7 +10,7 @@ const EDUCATION_ITEMS = [
     year: "2026",
     description:
       "Completed practical engineering tasks in Advanced Data Structures, Software Architecture, Relational Database Design, and Data Munging. Issued July 18, 2026 (Verification Code: 6a589100cbe9a0722fb0df97).",
-    certLink: "/certificates/klab-certificate.pdf",
+    certLink: "/certificates/walmart-certificate.pdf",
   },
   {
     id: 2,
@@ -28,7 +28,7 @@ const EDUCATION_ITEMS = [
     year: "2026",
     description:
       "Awarded Certificate of Participation as a member of team InzuTrust in the Digital Skills for Employability Startup Hackathon 2026, recognized for creativity, teamwork, and building market-ready digital solutions.",
-    certLink: "/\OneDrive\certificate_paper_only.pdf",
+    certLink: "https://go.fliplink.me/view/A77D2872-5363-47AC-AADD-CE8334965139",
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ const EDUCATION_ITEMS = [
     year: "2026",
     description:
       "Completed 14 weeks of intensive training under the Digital Skills for Employability (DSE) Program covering HTML, CSS, JavaScript, React.js, Node.js, MySQL/MongoDB, UI/UX Design, Graphic Design, and 10 ICDL modules.",
-    certLink: "/certificates/klab-certificate.pdf",
+    certLink: "https://go.fliplink.me/view/995E0BBB-9BD7-457E-9C00-7A12A7533E90",
   },
   {
     id: 5,
@@ -46,16 +46,17 @@ const EDUCATION_ITEMS = [
     year: "2026",
     description:
       "Earned the ICDL Profile Certificate (Candidate No. RW10017647) across 9 core digital modules: Computer & Online Essentials, Cyber Security, Artificial Intelligence, E-Commerce, Cloud Computing, Spreadsheets, Presentation (Advanced), Data Analytics, and Teamwork. Issued February 10, 2026.",
-    certLink: "/certificates/klab-certificate.pdf",
+    certLink: "https://go.fliplink.me/view/BC74FB88-CAF7-4651-BB35-3B9E835C6140",
   },
-  {
+        {
     id: 6,
-    title: "Full-Stack Software Engineering Training",
-    provider: "Alight Coding School (Rwanda)",
-    year: "2025",
+    title: "12-Month Software Development Certificate Programme",
+    provider: "Alight Tech-School (Rwanda)",
+    year: "2026",
     description:
-      "Completed practical training in full-stack web and mobile application development, gaining hands-on experience in frontend and backend engineering, application architecture, database integration, API development, and Figma UI/UX design.",
-    certLink: "/certificates/klab-certificate.pdf",
+      "Successfully completed the 12-Month Software Development Certificate Programme at Alight Tech-School (issued November 16, 2026), gaining hands-on expertise in full-stack web and mobile application development, application architecture, database integration, REST APIs, and Figma UI/UX design.",
+    certLink: "https://drive.google.com/file/d/1p_XaNmbeMQAi73OEMFbc9IgWDrWN8qnL/view?usp=sharing",
+    confirmLink: "https://drive.google.com/file/d/1HMzDXMuR9JviUzc4KmIE8dR2fqYuZKPI/view?usp=sharing",
   },
   {
     id: 7,
@@ -78,11 +79,20 @@ const EDUCATION_ITEMS = [
   {
     id: 9,
     title: "Bachelor in Computer Science",
-    provider: "University of Rwanda",
+    provider: "University of the People",
     year: "2024",
     description:
       "Completed core coursework in algorithms, data structures, relational databases, operating systems, computer networks, and software engineering principles, culminating in a full-stack capstone project.",
     certLink: "/certificates/klab-certificate.pdf",
+  },
+    {
+    id: 99,
+    title: "Andela Technical Leadership Program",
+    provider: "Andela Rwanda Ltd",
+    year: "2022 – 2023",
+    description:
+      "Successfully completed the intensive Andela Technical Leadership Program held from November 7, 2022 to September 1, 2023, focusing on full-stack software engineering, technical leadership, and collaborative product delivery.",
+    certLink: "https://drive.google.com/file/d/18eYiw1xdA3OGeKLoh4q6ryKjXviQCEqv/view?usp=sharing",
   },
   {
     id: 10,
@@ -91,7 +101,7 @@ const EDUCATION_ITEMS = [
     year: "2023",
     description:
       "Completed Kepler's Iteme instructional program focused on English, Mathematics, Technology, and Professional Competencies to support transition into higher education and career paths.",
-    certLink: "/certificates/klab-certificate.pdf",
+    certLink: "https://go.fliplink.me/view/010F664B-F25F-4C75-A7BF-B68FCC4AAF9D",
   },
 ];
 
@@ -304,6 +314,19 @@ export default function Experience() {
                           Click here <ExternalLink className="w-3.5 h-3.5" />
                         </a>{" "}
                         to view the certificate
+                        {item.confirmLink && (
+                          <>
+                            {" "}or{" "}
+                            <a
+                              href={item.confirmLink}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 text-[#2c7cf6] hover:text-[#60a5fa] font-medium hover:underline underline-offset-4 transition-colors"
+                            >
+                              confirmation letter <ExternalLink className="w-3.5 h-3.5" />
+                            </a>
+                          </>
+                        )}
                       </>
                     )}
                   </p>
