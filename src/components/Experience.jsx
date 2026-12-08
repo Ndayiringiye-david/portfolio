@@ -108,6 +108,15 @@ const EDUCATION_ITEMS = [
 const EXPERIENCE_ITEMS = [
   {
     id: 1,
+    title: "Full-Stack Engineer",
+    provider: "Evergrow Digital",
+    year: "2026 – Present",
+    description:
+      "Designing and developing scalable full-stack web applications using React.js, Node.js, Express.js, and Django, with end-to-end API design, database integration (MongoDB/MySQL), and system architecture. Collaborating with cross-functional teams to build real-time features, data-driven dashboards, and intuitive UI/UX in Figma while maintaining clean code, Git workflows, security best practices, and high-availability cloud deployments.",
+    certLink: null,
+  },
+  {
+    id: 2,
     title: "AI Trainer & Workflow Architecture Specialist",
     provider: "Mindrift (Remote)",
     year: "2026",
@@ -116,7 +125,7 @@ const EXPERIENCE_ITEMS = [
     certLink: null,
   },
   {
-    id: 2,
+    id: 3,
     title: "Systems & Web Automation Engineer",
     provider: "Verlet Robotics",
     year: "2025 – 2026",
@@ -125,7 +134,7 @@ const EXPERIENCE_ITEMS = [
     certLink: null,
   },
   {
-    id: 3,
+    id: 4,
     title: "Full-Stack Engineer",
     provider: "Empower Foundation (Remote)",
     year: "2024 – 2026",
@@ -134,7 +143,7 @@ const EXPERIENCE_ITEMS = [
     certLink: null,
   },
   {
-    id: 4,
+    id: 5,
     title: "Full-Stack Engineer",
     provider: "abytechhub (Remote)",
     year: "2025",
@@ -143,7 +152,7 @@ const EXPERIENCE_ITEMS = [
     certLink: null,
   },
   {
-    id: 5,
+    id: 6,
     title: "Mentor Assistant",
     provider: "Combanga Ngarama (Volunteer)",
     year: "2024 – 2025",
@@ -152,7 +161,7 @@ const EXPERIENCE_ITEMS = [
     certLink: null,
   },
   {
-    id: 6,
+    id: 7,
     title: "Full-Stack Web Developer",
     provider: "Mapendano Voyages",
     year: "2024",
@@ -161,7 +170,7 @@ const EXPERIENCE_ITEMS = [
     certLink: null,
   },
   {
-    id: 7,
+    id: 8,
     title: "Full-Stack Web Developer",
     provider: "TechCorp Inc. (Remote)",
     year: "2023 – 2024",
@@ -170,7 +179,7 @@ const EXPERIENCE_ITEMS = [
     certLink: null,
   },
   {
-    id: 8,
+    id: 9,
     title: "Full-Stack Engineer Intern",
     provider: "Iremehub",
     year: "2022 – 2023",

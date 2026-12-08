@@ -1,0 +1,37 @@
+warning: in the working copy of 'src/Component/Head.jsx', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/src/Component/Head.jsx b/src/Component/Head.jsx[m
+[1mindex e5e5932..9a35f44 100644[m
+[1m--- a/src/Component/Head.jsx[m
+[1m+++ b/src/Component/Head.jsx[m
+[36m@@ -15,11 +15,11 @@[m [mconst navItems = [[m
+ const Header = () => {[m
+   const [isMenuOpen, setIsMenuOpen] = useState(false)[m
+   const [isScrolled, setIsScrolled] = useState(false)[m
+[31m-  const [theme, setTheme] = useState("light")[m
+[32m+[m[32m  const [theme, setTheme] = useState("dark")[m
+   const [activeName, setActiveName] = useState("Home")[m
+ [m
+   useEffect(() => {[m
+[31m-    const savedTheme = localStorage.getItem("theme") || "light"[m
+[32m+[m[32m    const savedTheme = localStorage.getItem("theme") || "dark"[m
+     setTheme(savedTheme)[m
+     applyTheme(savedTheme)[m
+   }, [])[m
+[1mdiff --git a/src/Component/theme-provider.jsx b/src/Component/theme-provider.jsx[m
+[1mindex d03c9ce..bb06172 100644[m
+[1m--- a/src/Component/theme-provider.jsx[m
+[1m+++ b/src/Component/theme-provider.jsx[m
+[36m@@ -1,11 +1,11 @@[m
+[31m-"use client"[m
+[32m+[m[32m﻿"use client"[m
+ [m
+ import React, { createContext, useContext, useEffect, useState } from "react"[m
+ [m
+ const ThemeContext = createContext(undefined)[m
+ [m
+ export function ThemeProvider({ children }) {[m
+[31m-  const [theme, setTheme] = useState("light")[m
+[32m+[m[32m  const [theme, setTheme] = useState("dark")[m
+ [m
+   useEffect(() => {[m
+     const savedTheme = localStorage.getItem("theme")[m
