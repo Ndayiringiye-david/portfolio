@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react"
+import React, { useState } from "react"
 import { motion } from "framer-motion"
 import { Github, Globe, ShoppingCart, Calendar, Cloud, Smartphone, ArrowRight, ChevronUp } from "lucide-react"
 
@@ -6,6 +6,8 @@ import ecommerceImage from "../../public/images/ecommerce.png"
 import medicalImage from "../../public/images/medical.png"
 import alightImage from "../../public/images/alight.png"
 import bankImage from "../../public/images/bank.png"
+import inzutrustImage from "../../public/images/inzutrust.png"
+import animarketingImage from "../../public/images/animarketing.png"
 
 const Projects = () => {
   const [filter, setFilter] = useState("all")
@@ -59,6 +61,30 @@ const Projects = () => {
       githubUrl: "https://github.com",
       icon: Smartphone,
       category: "mobile",
+    },
+    {
+      id: 5,
+      title: "Animarketing",
+      description:
+        "A digital livestock marketplace where farmers and breeders can buy, sell and manage animals, with verified animal profiles, veterinary support and delivery tracking.",
+      image: animarketingImage,
+      technologies: ["Next.js", "Node.js", "PostgreSQL", "LLMs"],
+      liveUrl: "#",
+      githubUrl: "#",
+      icon: ShoppingCart,
+      category: "fullstack",
+    },
+    {
+      id: 6,
+      title: "InzuTrust",
+      description:
+        "A rental management platform for Rwanda with secure payments, digital leases and tenant trust scores.",
+      image: inzutrustImage,
+      technologies: ["Next.js", "Node.js", "PostgreSQL", "LLMs"],
+      liveUrl: "https://inzutrust.vercel.app/",
+      githubUrl: "#",
+      icon: Cloud,
+      category: "fullstack",
     },
   ]
 
@@ -141,7 +167,7 @@ const Projects = () => {
               >
                 <div className="group h-full flex flex-col overflow-hidden rounded-lg bg-card/50 backdrop-blur-sm hover:shadow-xl transition-all duration-500 border border-border">
                   <div className="relative overflow-hidden">
-                    <img src={project.image} alt={project.title} className="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+                    <img src={project.image} alt={project.title} className={`w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110 ${project.id === 5 ? "object-top" : ""}`} loading="lazy" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                     <div className="absolute top-4 right-4 w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center shadow-lg transform translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
                       <Icon className="w-6 h-6 text-white" />
